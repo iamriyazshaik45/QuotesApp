@@ -1,4 +1,4 @@
-<img width="1080" height="2340" alt="image" src="https://github.com/user-attachments/assets/f2e3a87e-aee3-4d8b-b5e7-413f54f3ca2e" /># QuotesApp 📱
+# QuotesApp 📱
 
 A native Android application built using **Kotlin**, following the MVVM architectural pattern and modern Android development practices.
 
