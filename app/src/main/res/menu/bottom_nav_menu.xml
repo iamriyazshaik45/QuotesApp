@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/quotesFragment"
+        android:icon="@drawable/ic_quote"
+        android:title="@string/title_quotes_home" />
+
+    <item
+        android:id="@+id/savedQuotesFragment"
+        android:icon="@drawable/ic_bookmark_filled"
+        android:title="@string/title_saved_quotes" />
+
+    <item
+        android:id="@+id/favoriteQuotesFragment"
+        android:icon="@drawable/ic_favorite_filled"
+        android:title="@string/title_favorite_quotes" />
+</menu>

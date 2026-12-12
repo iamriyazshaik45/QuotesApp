@@ -1,0 +1,13 @@
+package com.riyazproject.quotesapp.utils
+
+/**
+ * Represents the outcome of an asynchronous operation.
+ */
+sealed class Resource<out T> {
+    data object Loading : Resource<Nothing>()
+    data class Success<out T>(val data: T) : Resource<T>()
+    data class Error(
+        val message: String,
+        val throwable: Throwable? = null
+    ) : Resource<Nothing>()
+}

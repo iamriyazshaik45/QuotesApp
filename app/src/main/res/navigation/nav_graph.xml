@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/quotesFragment">
+
+    <action
+        android:id="@+id/action_global_quoteDetailsFragment"
+        app:destination="@id/quoteDetailsFragment"
+        app:enterAnim="@android:anim/fade_in"
+        app:exitAnim="@android:anim/fade_out"
+        app:popEnterAnim="@android:anim/fade_in"
+        app:popExitAnim="@android:anim/fade_out" />
+
+    <fragment
+        android:id="@+id/quotesFragment"
+        android:name="com.riyazproject.quotesapp.ui.quotes.QuotesFragment"
+        android:label="@string/title_quotes_home"
+        tools:layout="@layout/fragment_quotes" />
+
+    <fragment
+        android:id="@+id/savedQuotesFragment"
+        android:name="com.riyazproject.quotesapp.ui.saved.SavedQuotesFragment"
+        android:label="@string/title_saved_quotes"
+        tools:layout="@layout/fragment_saved_quotes" />
+
+    <fragment
+        android:id="@+id/favoriteQuotesFragment"
+        android:name="com.riyazproject.quotesapp.ui.favorites.FavoriteQuotesFragment"
+        android:label="@string/title_favorite_quotes"
+        tools:layout="@layout/fragment_favorite_quotes" />
+
+    <fragment
+        android:id="@+id/quoteDetailsFragment"
+        android:name="com.riyazproject.quotesapp.ui.details.QuoteDetailsFragment"
+        android:label="@string/title_quote_details"
+        tools:layout="@layout/fragment_quote_details" />
+
+</navigation>

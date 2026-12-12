@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuotesApp</string>
+
+    <!-- Navigation -->
+    <string name="title_quotes_home">Quotes</string>
+    <string name="title_saved_quotes">Saved</string>
+    <string name="title_favorite_quotes">Favorites</string>
+    <string name="title_quote_details">Quote Details</string>
+
+    <!-- Home Screen -->
+    <string name="search_quotes_hint">Search loaded quotes or authors</string>
+    <string name="search_saved_hint">Search saved quotes or authors</string>
+    <string name="retry">Retry</string>
+    <string name="error_generic">Unable to load quotes. Please try again.</string>
+    <string name="empty_home_title">No Quotes Found</string>
+    <string name="empty_home_subtitle">Try adjusting your search or pull down to refresh.</string>
+    <string name="scroll_to_top">Scroll to top</string>
+    <string name="loading_more">Loading more quotes…</string>
+
+    <!-- Saved Quotes Screen -->
+    <string name="empty_saved_title">No Saved Quotes Yet</string>
+    <string name="empty_saved_subtitle">Tap the bookmark icon on any quote to save it locally in Room.</string>
+    <string name="empty_saved_search_title">No Matching Saved Quotes</string>
+    <string name="empty_saved_search_subtitle">Try searching with a different keyword or author name.</string>
+    <string name="clear_all">Clear All</string>
+    <string name="clear_all_dialog_title">Clear All Saved Quotes?</string>
+    <string name="clear_all_dialog_message">This will remove all saved quotes. Your favorite quotes will be kept.</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm_clear">Clear</string>
+    <string name="saved_count_format">%1$d saved</string>
+
+    <!-- Favorite Quotes Screen -->
+    <string name="empty_favorites_title">No Favorite Quotes Yet</string>
+    <string name="empty_favorites_subtitle">Tap the heart icon on any quote to add it to your favorites.</string>
+    <string name="favorites_count_format">%1$d favorites</string>
+
+    <!-- Quote Details Screen -->
+    <string name="save_quote">Save Quote</string>
+    <string name="remove_saved">Remove Saved</string>
+    <string name="add_to_favorites">Mark as Favorite</string>
+    <string name="remove_from_favorites">Remove Favorite</string>
+    <string name="share_quote">Share Quote</string>
+    <string name="status_saved_locally">Saved Locally</string>
+    <string name="status_not_saved">Not Saved</string>
+    <string name="status_favorite">Favorite</string>
+    <string name="quote_id_format">Quote #%1$d</string>
+    <string name="author_format">— %1$s</string>
+
+    <!-- Accessibility -->
+    <string name="cd_save_quote">Save or remove quote</string>
+    <string name="cd_favorite_quote">Toggle favorite</string>
+    <string name="cd_quote_icon">Quote mark</string>
+    <string name="cd_error_icon">Error icon</string>
+</resources>
